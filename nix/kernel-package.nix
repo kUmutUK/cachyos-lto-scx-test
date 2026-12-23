@@ -9,10 +9,10 @@
 
 let
   cachyosKernelHelpers =
-    cachyosPkgs.callPackage "\${cachyosKernel}/helpers.nix" { };
+    cachyosPkgs.callPackage "${cachyosKernel}/helpers.nix" { };
 
   rtBoreLtoV3Kernel =
-    cachyosKernel.legacyPackages.\${system}.linux-cachyos-rt-bore-lto.override {
+    cachyosKernel.legacyPackages.${system}.linux-cachyos-rt-bore-lto.override {
       processorOpt = "x86_64-v3";
       bbr3 = true;
       inherit kcfi;
@@ -22,7 +22,7 @@ let
 
   scxTestKernel = baseKernel.override {
     pname = "linux-cachyos-rt-bore-lto-scx-test";
-    modDirVersion = "\${baseKernel.version}-cachyos-lto-scx-test";
+    modDirVersion = "${baseKernel.version}-cachyos-lto-scx-test";
     structuredExtraConfig = with cachyosPkgs.lib.kernel; {
       MAXSMP = cachyosPkgs.lib.mkForce no;
       NR_CPUS = cachyosPkgs.lib.mkForce (option (freeform "128"));
