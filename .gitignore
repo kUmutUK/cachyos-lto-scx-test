@@ -1,0 +1,9 @@
+result
+result-*
+.direnv
+.envrc.local
+*.qcow2
+*.img
+*.iso
+*.zst
+*.tar.*

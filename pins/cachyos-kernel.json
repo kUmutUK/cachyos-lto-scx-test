@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "extracted_from": {
+    "repository": "https://github.com/kUmutUK/nixos-hyprland-vfio",
+    "commit": "6f653db733c3d5ee498b287e6f402ce8f2f38489",
+    "files": [
+      "nixos/flake.nix",
+      "nixos/flake.lock",
+      "nixos/hosts/nixos/configuration.nix",
+      "nixos/hosts/nixos/host-settings.nix"
+    ]
+  },
+  "cachyos_kernel": {
+    "flake_ref": "github:xddxdd/nix-cachyos-kernel/release",
+    "locked_revision": "578f740f7a010b16e39d9d65ee238b027a17df41",
+    "nar_hash": "sha256-9g4RHYpSFoUvbZpYFAPHGZjhkjk67ScandYE+58MiNQ=",
+    "last_modified": 1797897492
+  },
+  "cachyos_nixpkgs": {
+    "locked_revision": "60de194ac424df6c3e05d66179667dc3e57ce838",
+    "nar_hash": "sha256-HDYiFubeq0jfEPJ3is3NP3YGHf+rMSREwNAyD/3PXIk="
+  },
+  "transitive_inputs": {
+    "flake_parts": {
+      "locked_revision": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+      "nar_hash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4="
+    },
+    "flake_compat": {
+      "locked_revision": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
+      "nar_hash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns="
+    },
+    "nixpkgs_lib": {
+      "locked_revision": "052e13f3a0d2defdd6ac5024c21fc127d1da09ee",
+      "nar_hash": "sha256-2/n+aJ69nHqhMh3//zNOzohEu5bI29vtIhtXQ6Cns3M="
+    }
+  },
+  "kernel_profile": {
+    "package": "linux-cachyos-rt-bore-lto-scx-test",
+    "upstream_package": "linux-cachyos-rt-bore-lto",
+    "system": "x86_64-linux",
+    "processor_opt": "x86_64-v3",
+    "bbr3": true,
+    "kcfi": "configurable",
+    "MAXSMP": "n",
+    "NR_CPUS": 128,
+    "LOCALVERSION": "-cachyos-lto-scx-test",
+    "kernel_version_documented_by_source": "7.3.7"
+  }
+}
